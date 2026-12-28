@@ -75,7 +75,7 @@ Open the store:
 kubectl -n music-shop port-forward svc/frontend 8080:8080
 ```
 
-Then visit http://localhost:8080
+Then visit [URL or IP ]:8080
 
 ## Observability with Dash0
 
